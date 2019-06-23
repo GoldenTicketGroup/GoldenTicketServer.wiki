@@ -6,7 +6,7 @@
     - [공연 수정]()
 - 응모(Lottery)
     - [응모 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%9D%91%EB%AA%A8-%EB%93%B1%EB%A1%9D)
-    - [응모 상세 조회]()
+    - [응모 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%9D%91%EB%AA%A8-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
     - [응모 리스트 조회]()
 - 당첨 티켓(Ticket?)
     - [당첨 티켓 리스트 조회]()
