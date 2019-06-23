@@ -1,0 +1,21 @@
+- User 
+    - [회원 가입](https://github.com/soptcomics/sopt-comics-api/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+    - [로그인](https://github.com/soptcomics/sopt-comics-api/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+    - [토큰 갱신](https://github.com/soptcomics/SOPT-COMICS-SERVER/wiki/%ED%86%A0%ED%81%B0-%EC%83%9D%EC%8B%A0)
+- Comics
+    - [만화 전체 보기](https://github.com/soptcomics/SOPT-COMICS-SERVER/wiki/%EB%A7%8C%ED%99%94-%EC%A0%84%EC%B2%B4-%EB%B3%B4%EA%B8%B0)
+    - [만화 상세 정보](https://github.com/soptcomics/sopt-comics-api/wiki/%EB%A7%8C%ED%99%94-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4)
+    - [만화 등록 하기](https://github.com/soptcomics/SOPT-COMICS-SERVER/wiki/%EB%A7%8C%ED%99%94-%EB%93%B1%EB%A1%9D-%ED%95%98%EA%B8%B0)
+- Banner
+    - [배너 전체 보기](https://github.com/soptcomics/SOPT-COMICS-SERVER/wiki/%EB%B0%B0%EB%84%88-%EC%A0%84%EC%B2%B4-%EB%B3%B4%EA%B8%B0)
+
+- Episode
+    - [에피소드 상세보기](https://github.com/soptcomics/sopt-comics-api/wiki/%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4)
+    - [에피소드 등록 하기](https://github.com/soptcomics/SOPT-COMICS-SERVER/wiki/%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C-%EB%93%B1%EB%A1%9D-%ED%95%98%EA%B8%B0)
+- Comment
+    - [댓글 전체보기](https://github.com/soptcomics/sopt-comics-api/wiki/%EB%8C%93%EA%B8%80-%EC%A0%84%EC%B2%B4%EB%B3%B4%EA%B8%B0)
+    - [댓글 작성하기](https://github.com/soptcomics/sopt-comics-api/wiki/%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+
+ - Likes
+    - [좋아요](https://github.com/soptcomics/SOPT-COMICS-SERVER/wiki/%EC%A2%8B%EC%95%84%EC%9A%94)
+    - [좋아요 취소](https://github.com/soptcomics/SOPT-COMICS-SERVER/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
