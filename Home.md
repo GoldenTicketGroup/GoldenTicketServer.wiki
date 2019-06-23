@@ -62,25 +62,4 @@ http://?????:3000
 > 2019.05.26
 > sample
 
-> 서버에 댓글 관련 기능, 에피소드 상세 보기 기능은 더미데이터를 아직 반환해주지 않습니다.
-
-> 기능은 구현되어있지 않기 때문에 데이터는 매번 같은 값만 나올 것입니다.
-
-> URL 정했던 거에서 수정 된 점 있으니 참고해주시기 바랍니다.
-
-> 회원가입 -> [POST] ~/auth/user/signup 로 변경
-
-> 로그인   -> [POST] ~/auth/user/signin 로 변경
-
->  URL 변경 -> [GET] ~/webtoon/comics/sort/:flag 로 변경
-
-> 메인화면에서 만화 전체보기로 수정
-
-> 만화 상세 보기   -> [GET] ~/webtoon/comics/:comicsIdx 로 변경
-
-> 에피소드 상세 보기   -> [GET] ~/webtoon/comics/episodes/:episodeIdx 로 변경
-
-> 댓글 전체 보기   -> [GET] ~/webtoon/comics/episodes/:episodeIdx/comments 로 변경
-
-> 댓글 작성하기   -> [POST] ~/webtoon/comics/episodes/:episodeIdx/comments 로 변경
 --------------
