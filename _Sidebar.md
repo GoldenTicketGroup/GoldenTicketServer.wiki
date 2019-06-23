@@ -5,7 +5,7 @@
     - [공연 삭제]()
     - [공연 수정]()
 - 응모(Lottery)
-    - [응모 등록]()
+    - [응모 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%9D%91%EB%AA%A8-%EB%93%B1%EB%A1%9D)
     - [응모 상세 조회]()
     - [응모 리스트 조회]()
 - 당첨 티켓(Ticket?)
