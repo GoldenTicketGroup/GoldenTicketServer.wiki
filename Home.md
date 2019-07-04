@@ -37,7 +37,7 @@ http://13.209.208.24:3000
 ### [스케쥴 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%8A%A4%EC%BC%80%EC%A5%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 ### [스케쥴 수절](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%8A%A4%EC%BC%80%EC%A5%B4-%EC%88%98%EC%A0%95)
 ### [스케쥴 삭제](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%8A%A4%EC%BC%80%EC%A5%B4-%EC%82%AD%EC%A0%9C)
-# 좋아요(Like) - Theater
+# 좋아요(Like) - SHOW
 ### [좋아요](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/좋아요)
 ### [좋아요 취소](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/좋아요-취소)
 # 콘텐츠(Post)
