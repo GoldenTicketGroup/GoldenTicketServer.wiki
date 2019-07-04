@@ -16,7 +16,7 @@ http://13.209.208.24:3000
 
 ### [홈 화면 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-화면-공연-리스트-조회)
 
-### [홈 화면 공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-상세-조회)
+### [홈 화면 공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-화면-공연-상세-조회)
 ### [공연 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-등록)
 ### [공연 삭제](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-삭제)
 ### [공연 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-수정)
