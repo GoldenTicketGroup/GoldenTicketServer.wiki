@@ -1,6 +1,6 @@
 - 공연 정보(Theater)
-    - [홈 화면 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EA%B3%B5%EC%97%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
-    - [홈 화면 공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-상세-조회)
+    - [홈 화면 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-화면-공연-리스트-조회)
+    - [홈 화면 공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-화면-공연-상세-조회)
     - [공연 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-등록)
     - [공연 삭제](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-삭제)
     - [공연 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-수정)
