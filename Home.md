@@ -58,7 +58,6 @@ http://13.209.208.24:3000
 ### [카드 작성](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-작성)
 ### [카드 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-수정)
 
-========================
 
 # 지난 이슈
 
