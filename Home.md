@@ -53,7 +53,7 @@ http://13.209.208.24:3000
 ### [유저 정보 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/유저-정보-조회)
 
 # 카드(Card)
-### [카드 전체 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-전체-조회)
+### [카드 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-리스트-조회)
 ### [공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-상세-조회)
 ### [카드 작성](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-작성)
 ### [카드 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-수정)
