@@ -1,5 +1,5 @@
 - 공연 정보(Show)
-    - [홈 화면 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-화면-공연-리스트-조회)
+    - [공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-리스트-조회)
     - [공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-상세-조회)
     - [공연 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-등록)
     - [공연 삭제](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-삭제)
