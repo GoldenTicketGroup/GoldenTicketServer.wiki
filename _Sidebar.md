@@ -20,6 +20,11 @@
     - [로그인](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/로그인)
     - [유저 정보 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/유저-정보-수정)
 
+
+- 카드(Card)
+    - [카드 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-리스트-조회)
+    - [카드 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-상세-조회)
+
 # 관리자 전용 API
 - 공연 (Show)
     - [공연 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-등록)
@@ -43,7 +48,3 @@
 # Deprecated
 - [홈 화면 공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-화면-공연-상세-조회)
 - [유저 정보 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/유저-정보-조회)
-
-- 카드(Card)
-    - [카드 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-리스트-조회)
-    - [카드 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-상세-조회)
