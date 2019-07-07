@@ -7,6 +7,7 @@
     - [공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-리스트-조회)
     - [공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-상세-조회)
     - [검색](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/검색)
+    - [해시태그 검색](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%EA%B2%80%EC%83%89)
 - 응모(Lottery)
     - [응모 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%9D%91%EB%AA%A8-%EB%93%B1%EB%A1%9D)
     - [응모 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%9D%91%EB%AA%A8-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
