@@ -4,7 +4,7 @@
     - [유저 정보 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/유저-정보-수정)
 
 - 공연 정보(Show)
-    - [추천 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/추천-공연-리스트-조회)
+    - [홈 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-공연-리스트-조회)
     - [공연 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-상세-조회)
     - [관심있는 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EA%B4%80%EC%8B%AC%EC%9E%88%EB%8A%94-%EA%B3%B5%EC%97%B0-%EC%A1%B0%ED%9A%8C)
 - 검색(Search)
