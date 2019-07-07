@@ -1,6 +1,6 @@
 BASE URL
 ============
-http://13.209.208.24:3000
+https://goldenticket.ga
 --------------
 
 # 유저(User)
