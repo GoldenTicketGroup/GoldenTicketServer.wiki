@@ -19,12 +19,13 @@
 - 좋아요(Like)
     - [좋아요](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/좋아요)
     - [좋아요 취소](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/좋아요-취소)
-- 콘텐츠(Post)
-    - [콘텐츠 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%BD%98%ED%85%90%EC%B8%A0-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
-
 - 카드(Card)
     - [카드 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-리스트-조회)
     - [카드 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/카드-상세-조회)
+
+- 콘텐츠(Post)
+    - [콘텐츠 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%BD%98%ED%85%90%EC%B8%A0-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+
 
 # 관리자 전용 API
 - 공연 (Show)
