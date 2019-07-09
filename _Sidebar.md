@@ -30,7 +30,7 @@
     - [공연 삭제](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-삭제)
     - [공연 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/공연-수정)
 - 응모 (Lottery)
-    - [당첨 삭제](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EB%8B%B9%EC%B2%A8-%EC%82%AD%EC%A0%9C)
+    - [응모 삭제](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EB%8B%B9%EC%B2%A8-%EC%82%AD%EC%A0%9C)
 - 스케쥴 정보(Schedule)
     - [스케쥴 등록](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%8A%A4%EC%BC%80%EC%A5%B4-%EB%93%B1%EB%A1%9D)
     - [스케쥴 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%8A%A4%EC%BC%80%EC%A5%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
