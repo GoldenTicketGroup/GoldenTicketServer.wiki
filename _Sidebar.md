@@ -16,7 +16,7 @@
     - [응모 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EC%9D%91%EB%AA%A8-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 - 당첨 티켓(Ticket)
     - [당첨 티켓 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EB%8B%B9%EC%B2%A8-%ED%8B%B0%EC%BC%93-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
-    - ['오늘' 당첨 티켓 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%EB%8B%B9%EC%B2%A8-%ED%8B%B0%EC%BC%93-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
+    - ['오늘' 당첨 티켓 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/'%EC%98%A4%EB%8A%98'%EB%8B%B9%EC%B2%A8-%ED%8B%B0%EC%BC%93-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
     - [(누적)당첨 티켓 상세 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/(%EB%88%84%EC%A0%81)%EB%8B%B9%EC%B2%A8-%ED%8B%B0%EC%BC%93-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 - 좋아요(Like)
     - [좋아요](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/좋아요)
