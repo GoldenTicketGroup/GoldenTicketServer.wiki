@@ -1,10 +1,3 @@
-### api 수정 사항 반영되었습니다(7월 8일 오후 3시 50분 기준)
-
-#### 당첨 티켓 상세 조회 -> show_idx 추가하기
-#### 공연 상세 조회 -> schedule 안에 draw_available 넣기, time 넣기
-#### 검색 -> req.params.text가 아닌 req.body.text 값으로 받기 (post로 바꾸고 url hashtag랑 겹치지 않게 수정하기)  
-#### 카드 상세 조회 -> card_content 누락된 부분 반영
-
 BASE URL
 ============
 https://goldenticket.ga
