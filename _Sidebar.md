@@ -2,6 +2,8 @@
     - [회원가입](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
     - [로그인](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/로그인)
     - [유저 정보 수정](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/유저-정보-수정)
+    - [회원탈퇴](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/회원-탈퇴)
+
 
 - 공연 정보(Show)
     - [홈 공연 리스트 조회](https://github.com/GoldenTicketGroup/GoldenTicketServer/wiki/홈-공연-리스트-조회)
